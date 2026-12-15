@@ -1,6 +1,6 @@
-# Dungeon Penetrator Privacy Policy
+# DunPen Privacy Policy
 
-Dungeon Penetrator is published by Dmitrii Kabanov. This policy describes the iPhone and iPad game, including optional online co-op when it is available.
+DunPen is published by Dmitrii Kabanov. This policy describes the iPhone and iPad game, including optional online co-op when it is available.
 
 ## Solo and Local Wi-Fi
 
@@ -26,4 +26,4 @@ We use online profile, room, and gameplay information to operate and secure onli
 
 In the game, go to **Multiplayer → Online co-op → Online profile → Delete online profile**. This is an online operation and is available outside an active room. The game confirms completion after the service has removed the profile and the device has cleared its public online credentials, reconnect data, and unclaimed online rewards. If the connection drops during deletion, return to Online profile to continue. Deletion does not remove your Solo characters, banked progress, or Local Wi-Fi data. If you choose to use online co-op again, the game can create a new guest profile.
 
-For privacy questions, requests concerning your data, or help with deletion, use the **App Support** link on the Dungeon Penetrator App Store listing. Do not send room codes, private keys, or saved games unless support specifically needs and requests the relevant information.
+For privacy questions, requests concerning your data, or help with deletion, use the **App Support** link on the DunPen App Store listing. Do not send room codes, private keys, or saved games unless support specifically needs and requests the relevant information.
