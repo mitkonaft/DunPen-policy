@@ -1,6 +1,6 @@
-# Dungeon Penetrator
+# DunPen
 
-Dungeon Penetrator is a pixel-art action roguelite for iPhone and iPad. Explore generated labyrinths, switch weapon loadouts, and fight bosses to bring loot back to the Hub.
+DunPen is a pixel-art action roguelite for iPhone and iPad. Explore generated labyrinths, switch weapon loadouts, and fight bosses to bring loot back to the Hub.
 
 ## Support
 
